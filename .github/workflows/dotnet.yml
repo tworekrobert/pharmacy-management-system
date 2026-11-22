@@ -21,4 +21,4 @@ jobs:
         run: dotnet build Apteka.sln --configuration Release --no-restore
 
       - name: Unit tests
-        run: dotnet test tests/Apteka.UnitTests --configuration Release --verbosity normal
+        run: dotnet test tests/Apteka.UnitTests --configuration Release --no-build --verbosity normal
