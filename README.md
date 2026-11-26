@@ -85,7 +85,7 @@ A university database-systems project combining a **C# / Avalonia UI** desktop c
 
 ## What The Project Shows
 
-This repository demonstrates practical work with a business-style desktop application, not only isolated CRUD screens.
+A business-style desktop application, not just a set of isolated CRUD screens.
 
 <table>
   <tr>
