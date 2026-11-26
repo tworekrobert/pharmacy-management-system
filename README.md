@@ -322,7 +322,7 @@ Both scripts write their output to `dist/packages/`:
 - `package-windows-zip.sh` builds a self-contained Windows x64 ZIP;
 - `package-macos-app.sh` builds a self-contained Apple Silicon `.app` and a `.dmg` (a `.zip` when `hdiutil` is not available).
 
-Large generated packages are better published as GitHub Releases instead of being committed directly into the repository history.
+`dist/` is ignored by git, so packages never end up in the repository.
 
 ---
 
